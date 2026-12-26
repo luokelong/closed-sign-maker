@@ -1,5 +1,8 @@
 # Closed Sign Maker
 
+> This project is a branch tool of **[Print-Ready Tools: Turn Any Idea Into a Form-based Vector PDF Generator](https://printreadytool.com/)**. Visit [https://printreadytool.com/](https://printreadytool.com/) to explore more Form-based and Vector-based PDF Generators.
+
+
 > Customize headlines, closure dates, return hours & themes
 
 Create a crisp, high-visibility printable "Closed" door sign for your storefront, office, café, clinic, or studio in seconds—no design software required. **Closed Sign Maker** lets you start from a clean minimal poster or one-click closure presets, add optional reopening hours and contact details, switch between US Letter and A4 paper sizes, preview four curated print themes in real time, and download a 100% vector PDF built for razor-sharp printing.
