@@ -1,0 +1,8 @@
+{
+  "name": "Closed Sign Maker",
+  "description": "Customize headlines, closure dates, return hours & themes to create printable vector closed signs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
